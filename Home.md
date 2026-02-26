@@ -100,3 +100,14 @@ Interface prototyping.
 Repository setup.  
 
 Prototype stage. Not production deployment.
+
+## Attachments
+
+Documento de Plan de Pruebas
+https://docs.google.com/document/d/1lyfjgeNZQyCTSCk9GOKbI61Giu1BqufLjQqmizbrSKo/edit?usp=sharing
+
+Documento de administración
+https://docs.google.com/document/d/1QnhQOD2MY3egkMplY7OGg5I2mqk3cotl_Y8lFvnvPAk/edit?usp=sharing
+
+Documento SRS
+https://docs.google.com/document/d/1q0suL3sIyVnFmyvDb8CXy2_ZpmI6thqmAuCOivzd8iQ/edit?usp=sharing
