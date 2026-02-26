@@ -1,28 +1,28 @@
-# PROJECT MANAGEMENT SYSTEM
-### Tech Mahindra
+# PROJECT MANAGEMENT SYSTEM  
+### Tech Mahindra  
 
 ---
 
-## Team
+## Team  
 **TechVision Solutions**
 
 Roberto Diego Peiro Loera – A00839309  
 Patricio Flores García – A00837334  
 Enrique Antonio Pires Rodríguez – A01424547  
 Mario Eduardo Burgos Castro – A00838607  
-Guillermo Lira Sanchez – A00838139  
+Guillermo Lira Sánchez – A00838139  
 
 ---
 
-## Objective
+## Objective  
 
-Design a structured and centralized Project Management System for internal monitoring, control, and supervision of projects within Tech Mahindra.
+Design a structured and centralized Project Management System for internal monitoring, control, and supervision of projects within Tech Mahindra.  
 
-The platform focuses on clarity, control, and visibility.
+The platform focuses on clarity, control, and visibility.  
 
 ---
 
-## Problem
+## Problem  
 
 Multiple concurrent projects generate:
 
@@ -32,24 +32,24 @@ Multiple concurrent projects generate:
 - Inefficient monitoring  
 - Fragmented supervision  
 
-This reduces operational efficiency and strategic control.
+This reduces operational efficiency and strategic control.  
 
 ---
 
-## Solution
+## Solution  
 
 A web-based Project Management System composed of:
 
-### 1. Secure Access
+### 1. Secure Access  
 Authentication-based login.
 
-### 2. Central Dashboard
+### 2. Central Dashboard  
 Overview of:
 - Active projects  
 - Status indicators  
 - Performance tracking  
 
-### 3. Status Classification System
+### 3. Status Classification System  
 Visual monitoring using:
 
 Green — On Track  
@@ -58,10 +58,10 @@ Red — Critical
 
 Immediate identification of project health.
 
-### 4. Deadline Monitoring
+### 4. Deadline Monitoring  
 Alert system for upcoming or overdue tasks.
 
-### 5. Project Detail Module
+### 5. Project Detail Module  
 Each project contains:
 - Description  
 - Assigned team  
@@ -71,7 +71,7 @@ Each project contains:
 
 ---
 
-## Partial Deliverables
+## Partial Deliverables  
 
 - Functional Requirements  
 - Non-Functional Requirements  
@@ -83,7 +83,7 @@ Each project contains:
 
 ---
 
-## Technologies
+## Technologies  
 
 HTML  
 CSS  
@@ -92,7 +92,7 @@ GitHub
 
 ---
 
-## Scope (Phase 1)
+## Scope (Phase 1)  
 
 Concept definition.  
 Requirements structuring.  
@@ -101,13 +101,15 @@ Repository setup.
 
 Prototype stage. Not production deployment.
 
-## Attachments
+---
 
-Documento de Plan de Pruebas
-https://docs.google.com/document/d/1lyfjgeNZQyCTSCk9GOKbI61Giu1BqufLjQqmizbrSKo/edit?usp=sharing
+## Attachments  
 
-Documento de administración
-https://docs.google.com/document/d/1QnhQOD2MY3egkMplY7OGg5I2mqk3cotl_Y8lFvnvPAk/edit?usp=sharing
+Plan de Pruebas  
+https://docs.google.com/document/d/1xS40M7Bbykmf3WY88Rx_C7ULIJbEWnXWg2FPkgzDUuA/edit?tab=t.0  
 
-Documento SRS
-https://docs.google.com/document/d/1q0suL3sIyVnFmyvDb8CXy2_ZpmI6thqmAuCOivzd8iQ/edit?usp=sharing
+Documento de Administración  
+https://docs.google.com/document/d/1QnhQOD2MY3egkMplY7OGg5I2mqk3cotl_Y8lFvnvPAk/edit?usp=sharing  
+
+Documento SRS  
+https://docs.google.com/document/d/1q0suL3sIyVnFmyvDb8CXy2_ZpmI6thqmAuCOivzd8iQ/edit?usp=sharing  
