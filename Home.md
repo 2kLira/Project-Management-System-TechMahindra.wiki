@@ -1,9 +1,9 @@
-# PROJECT MANAGEMENT SYSTEM  
+# SISTEMA DE GESTIÓN DE PROYECTOS  
 ### Tech Mahindra  
 
 ---
 
-## Team  
+## Equipo  
 **TechVision Solutions**
 
 Roberto Diego Peiro Loera – A00839309  
@@ -14,76 +14,76 @@ Guillermo Lira Sánchez – A00838139
 
 ---
 
-## Objective  
+## Objetivo  
 
-Design a structured and centralized Project Management System for internal monitoring, control, and supervision of projects within Tech Mahindra.  
+Diseñar un Sistema de Gestión de Proyectos estructurado y centralizado para el monitoreo, control y supervisión interna de proyectos dentro de Tech Mahindra.  
 
-The platform focuses on clarity, control, and visibility.  
-
----
-
-## Problem  
-
-Multiple concurrent projects generate:
-
-- Limited visibility  
-- Delayed deliverables  
-- Weak risk identification  
-- Inefficient monitoring  
-- Fragmented supervision  
-
-This reduces operational efficiency and strategic control.  
+La plataforma se enfoca en claridad, control y visibilidad en tiempo real.  
 
 ---
 
-## Solution  
+## Problema  
 
-A web-based Project Management System composed of:
+La existencia de múltiples proyectos al mismo tiempo genera:
 
-### 1. Secure Access  
-Authentication-based login.
+- Visibilidad limitada  
+- Entregables retrasados  
+- Débil identificación de riesgos  
+- Monitoreo ineficiente  
+- Supervisión fragmentada  
 
-### 2. Central Dashboard  
-Overview of:
-- Active projects  
-- Status indicators  
-- Performance tracking  
-
-### 3. Status Classification System  
-Visual monitoring using:
-
-Green — On Track  
-Yellow — At Risk  
-Red — Critical  
-
-Immediate identification of project health.
-
-### 4. Deadline Monitoring  
-Alert system for upcoming or overdue tasks.
-
-### 5. Project Detail Module  
-Each project contains:
-- Description  
-- Assigned team  
-- Timeline  
-- Budget status  
-- Progress level  
+Esto reduce la eficiencia operativa y el control estratégico.  
 
 ---
 
-## Partial Deliverables  
+## Solución  
 
-- Functional Requirements  
-- Non-Functional Requirements  
-- System Architecture Overview  
-- UI Mockups (Login & Dashboard)  
+Un Sistema de Gestión de Proyectos basado en web compuesto por:
+
+### 1. Acceso Seguro  
+Inicio de sesión con autenticación basada en credenciales.
+
+### 2. Dashboard Central  
+Vista general de:
+- Proyectos activos  
+- Indicadores de estado  
+- Seguimiento de desempeño  
+
+### 3. Sistema de Clasificación de Estado  
+Monitoreo visual mediante semáforo:
+
+Verde — En tiempo  
+Amarillo — En riesgo  
+Rojo — Crítico  
+
+Permite identificar de inmediato la salud del proyecto.
+
+### 4. Monitoreo de Fechas Límite  
+Sistema de alertas para tareas próximas a vencer o vencidas.
+
+### 5. Módulo de Detalle del Proyecto  
+Cada proyecto contiene:
+- Descripción  
+- Equipo asignado  
+- Línea de tiempo  
+- Estado del presupuesto  
+- Nivel de avance  
+
+---
+
+## Entregables Parciales  
+
+- Requerimientos Funcionales  
+- Requerimientos No Funcionales  
+- Vista general de la Arquitectura del Sistema  
+- Mockups de UI (Login y Dashboard)  
 - Wireframes  
-- Initial HTML/CSS Prototype  
-- Repository Structure  
+- Prototipo inicial en HTML/CSS  
+- Estructura del repositorio  
 
 ---
 
-## Technologies  
+## Tecnologías  
 
 HTML  
 CSS  
@@ -92,18 +92,18 @@ GitHub
 
 ---
 
-## Scope (Phase 1)  
+## Alcance (Fase 1)  
 
-Concept definition.  
-Requirements structuring.  
-Interface prototyping.  
-Repository setup.  
+Definición conceptual.  
+Estructuración de requerimientos.  
+Prototipado de interfaces.  
+Configuración del repositorio.  
 
-Prototype stage. Not production deployment.
+Etapa de prototipo. No incluye despliegue en producción.  
 
 ---
 
-## Attachments  
+## Plan de Proyecto y Documento de Requerimientos  
 
 Plan de Pruebas  
 https://docs.google.com/document/d/1xS40M7Bbykmf3WY88Rx_C7ULIJbEWnXWg2FPkgzDUuA/edit?tab=t.0  
