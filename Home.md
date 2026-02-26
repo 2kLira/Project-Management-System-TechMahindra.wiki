@@ -83,12 +83,11 @@ Cada proyecto contiene:
 
 ---
 
-## Tecnologías  
+## Stack Tecnologico  
 
-HTML  
-CSS  
-Git  
-GitHub  
+Express js - Backend
+React - Frontend
+PostgreSQL - DB
 
 ---
 
@@ -103,7 +102,7 @@ Etapa de prototipo. No incluye despliegue en producción.
 
 ---
 
-## Plan de Proyecto y Documento de Requerimientos  
+## Plan de Proyecto y Documento de Requerimientos
 
 Plan de Pruebas  
 https://docs.google.com/document/d/1xS40M7Bbykmf3WY88Rx_C7ULIJbEWnXWg2FPkgzDUuA/edit?tab=t.0  
