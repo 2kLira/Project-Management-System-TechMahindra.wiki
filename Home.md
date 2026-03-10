@@ -1,105 +1,138 @@
-# SISTEMA DE GESTIÓN DE PROYECTOS  
-### Tech Mahindra  
+# Tech Mahindra – Project Management System
 
----
-
-## Equipo  
+## Equipo
 **TechVision Solutions**
 
-Roberto Diego Peiro Loera – A00839309  
-Patricio Flores García – A00837334  
-Enrique Antonio Pires Rodríguez – A01424547  
-Mario Eduardo Burgos Castro – A00838607  
-Guillermo Lira Sánchez – A00838139  
+| Nombre | Matrícula |
+|---|---|
+| Roberto Diego Peiro Loera | A00839309 |
+| Patricio Flores García | A00837334 |
+| Enrique Antonio Pires Rodríguez | A01424547 |
+| Mario Eduardo Burgos Castro | A00838607 |
+| Guillermo Lira Sánchez | A00838139 |
 
 ---
 
-## Objetivo  
+## Objetivo del Sistema
 
-Diseñar un Sistema de Gestión de Proyectos estructurado y centralizado para el monitoreo, control y supervisión interna de proyectos dentro de Tech Mahindra.  
+Diseñar un **Sistema de Gestión de Proyectos** estructurado y centralizado para el monitoreo, control y supervisión interna de proyectos dentro de **Tech Mahindra**.
 
-La plataforma se enfoca en claridad, control y visibilidad en tiempo real.  
-
----
-
-## Problema  
-
-La existencia de múltiples proyectos al mismo tiempo genera:
-
-- Visibilidad limitada  
-- Entregables retrasados  
-- Débil identificación de riesgos  
-- Monitoreo ineficiente  
-- Supervisión fragmentada  
-
-Esto reduce la eficiencia operativa y el control estratégico.  
+La plataforma busca mejorar la claridad operativa, el control administrativo y la visibilidad en tiempo real del estado de los proyectos.
 
 ---
 
-## Solución  
+## Problema
 
-Un Sistema de Gestión de Proyectos basado en web compuesto por:
+La gestión simultánea de múltiples proyectos dentro de la organización genera varios problemas operativos:
 
-### 1. Acceso Seguro  
-Inicio de sesión con autenticación basada en credenciales.
+- Visibilidad limitada del estado real de los proyectos
+- Retrasos en entregables
+- Identificación tardía de riesgos
+- Monitoreo ineficiente
+- Supervisión fragmentada entre responsables y áreas
 
-### 2. Dashboard Central  
-Vista general de:
-- Proyectos activos  
-- Indicadores de estado  
-- Seguimiento de desempeño  
+Estas situaciones reducen la eficiencia operativa y dificultan la toma de decisiones estratégicas.
 
-### 3. Sistema de Clasificación de Estado  
+---
+
+## Solución Propuesta
+
+Se propone el desarrollo de un **Sistema Web de Gestión de Proyectos** que centralice la información relevante de cada proyecto y facilite su seguimiento de forma clara, estructurada y visual.
+
+El sistema contempla los siguientes componentes principales:
+
+### 1. Acceso Seguro
+Inicio de sesión mediante autenticación basada en credenciales para garantizar acceso controlado a la información.
+
+### 2. Dashboard Central
+Vista general de los proyectos activos con indicadores clave de estado, avance y seguimiento.
+
+### 3. Sistema de Clasificación de Estado
 Monitoreo visual mediante semáforo:
 
-Verde — En tiempo  
-Amarillo — En riesgo  
-Rojo — Crítico  
+| Estado | Significado |
+|---|---|
+|  Verde | Proyecto en tiempo |
+|  Amarillo | Proyecto en riesgo |
+|  Rojo | Proyecto crítico |
 
-Permite identificar de inmediato la salud del proyecto.
+Este esquema permite identificar de forma inmediata la salud general de cada proyecto.
 
-### 4. Monitoreo de Fechas Límite  
-Sistema de alertas para tareas próximas a vencer o vencidas.
+### 4. Monitoreo de Fechas Límite
+Sistema de alertas para tareas y entregables próximos a vencer o vencidos.
 
-### 5. Módulo de Detalle del Proyecto  
-Cada proyecto contiene:
-- Descripción  
-- Equipo asignado  
-- Línea de tiempo  
-- Estado del presupuesto  
-- Nivel de avance  
+### 5. Módulo de Detalle del Proyecto
+Cada proyecto puede incluir:
 
----
-
-## Entregables Parciales  
-
-- Requerimientos Funcionales  
-- Requerimientos No Funcionales  
-- Vista general de la Arquitectura del Sistema  
-- Mockups de UI (Login y Dashboard)  
-- Wireframes  
-- Prototipo inicial en HTML/CSS  
-- Estructura del repositorio  
+- Descripción
+- Equipo asignado
+- Línea de tiempo
+- Estado del presupuesto
+- Nivel de avance
+- Entregables parciales
 
 ---
 
-## Stack Tecnologico  
+## Requerimientos Considerados
 
-Express js - Backend
-React - Frontend
-PostgreSQL - DB
+Durante la fase actual del proyecto se trabajó en:
+
+- Requerimientos funcionales
+- Requerimientos no funcionales
+- Vista general de la arquitectura del sistema
+- Mockups de UI (Login y Dashboard)
+- Wireframes
+- Prototipo inicial en HTML/CSS
+- Estructura del repositorio
 
 ---
 
-## Alcance (Fase 1)  
+## Stack Tecnológico
 
-Definición conceptual.  
-Estructuración de requerimientos.  
-Prototipado de interfaces.  
-Configuración del repositorio.  
+| Capa | Tecnología |
+|---|---|
+| Frontend | React |
+| Backend | Express.js |
+| Base de datos | PostgreSQL |
 
-Etapa de prototipo. No incluye despliegue en producción.  
+---
 
+## Alcance de la Fase 1
+
+La primera fase del proyecto contempla:
+
+- Definición conceptual del sistema
+- Estructuración de requerimientos
+- Prototipado de interfaces
+- Configuración inicial del repositorio
+
+**Importante:** esta etapa corresponde a un **prototipo funcional inicial**, por lo que todavía **no contempla despliegue a producción**.
+
+---
+
+## ¿Cómo funciona el sistema?
+
+El flujo general del sistema es el siguiente:
+
+1. El usuario inicia sesión con sus credenciales.
+2. El sistema valida la autenticación en el backend.
+3. Una vez dentro, el usuario accede al dashboard principal.
+4. El dashboard muestra los proyectos activos y sus indicadores de estado.
+5. El usuario puede seleccionar un proyecto para revisar su información detallada.
+6. El sistema permite monitorear avances, fechas límite, entregables y estado general.
+
+En esta etapa, el sistema está orientado a centralizar la información del proyecto y hacer más clara su supervisión.
+
+---
+
+## ¿Cómo ejecutar el sistema localmente?
+
+> Estas instrucciones pueden ajustarse según la estructura final del repositorio. Se presentan como base formal para el wiki técnico.
+
+### 1. Clonar el repositorio
+
+```bash
+git clone https://github.com/2kLira/Project-Management-System-TechMahindra
 ---
 
 ## Plan de Proyecto y Documento de Requerimientos
