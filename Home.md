@@ -133,8 +133,8 @@ En esta etapa, el sistema está orientado a centralizar la información del proy
 
 ```bash
 git clone https://github.com/2kLira/Project-Management-System-TechMahindra
----
 ```
+
 
 ## Plan de Proyecto y Documento de Requerimientos
 
