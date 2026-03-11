@@ -1,5 +1,3 @@
-# Arquitectura del Sistema
-
 El sistema está diseñado utilizando una arquitectura web de tres capas. La idea principal es separar la interfaz de usuario, la lógica del sistema y el almacenamiento de datos. Esto permite que el sistema sea más fácil de mantener y modificar si en el futuro se agregan nuevas funcionalidades o módulos.
 
 La arquitectura general del sistema se divide en tres componentes principales.
