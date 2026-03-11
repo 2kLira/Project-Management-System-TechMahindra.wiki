@@ -64,3 +64,34 @@ El flujo básico del sistema funciona de la siguiente manera:
 6. El frontend actualiza la interfaz y muestra la información al usuario.
 
 Este flujo permite que cada componente del sistema tenga una responsabilidad clara, lo cual facilita el desarrollo, mantenimiento y evolución del proyecto.
+
+# Diagrama de Arquitectura
+
+Para entender mejor cómo se comunican los componentes del sistema, el siguiente diagrama muestra la arquitectura general de la aplicación.
+
+El sistema sigue una estructura típica de aplicación web donde el usuario interactúa con el frontend, el frontend se comunica con el backend mediante una API y el backend gestiona la información almacenada en la base de datos.
+
+
+
+User[Usuario]
+
+Frontend[Frontend React]
+
+API[Backend API\nExpress.js]
+
+Auth[Servicio de Autenticación]
+
+Projects[Gestión de Proyectos]
+
+Risk[Gestión de Riesgos]
+
+DB[(PostgreSQL Database)]
+
+User --> Frontend
+Frontend --> API
+API --> Auth
+API --> Projects
+API --> Risk
+Projects --> DB
+Risk --> DB
+Auth --> DB
