@@ -103,6 +103,7 @@ Auth --> DB
 
 API --> AI
 AI -->|Clasificación de riesgo\nEstado del proyecto\nSemáforo| API
+
 # Flujo de Ramas del Repositorio
 
 Para el desarrollo del proyecto utilizamos un flujo de ramas relativamente simple en GitHub. La idea era mantener una versión estable del sistema mientras cada integrante podía trabajar en nuevas funcionalidades sin afectar directamente el código principal.
