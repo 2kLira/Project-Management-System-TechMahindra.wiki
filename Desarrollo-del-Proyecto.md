@@ -39,91 +39,53 @@ feature/auth-system
 feature/project-module
 feature/risk-analysis
 
-Cada integrante puede trabajar en su propia rama sin afectar directamente el código del resto del sistema.
 
-Cuando una funcionalidad está terminada se abre un Pull Request para integrar los cambios a la rama develop.
+Cada quien trabajaba en su propia rama y cuando una funcionalidad ya estaba más o menos lista se hacía un **Pull Request** para integrarla con el resto del código.
 
----
+En algunos casos usamos también una rama intermedia llamada **develop** para juntar cambios antes de pasarlos a main, sobre todo cuando varias personas estaban modificando partes del backend o del frontend al mismo tiempo.
 
-# Pull Requests
+## Pull Requests
 
-Los **Pull Requests** se utilizan para revisar cambios antes de integrarlos al repositorio principal.
+Los Pull Requests nos ayudaron principalmente para revisar cambios antes de integrarlos al proyecto principal.
 
-Esto permite que otros miembros del equipo puedan ver qué archivos fueron modificados, comentar cambios o detectar posibles problemas antes de hacer el merge.
+Cuando alguien terminaba una parte del sistema abría un PR y ahí los demás podían ver qué archivos cambiaron. GitHub muestra bastante claro las diferencias entre versiones del código, así que era relativamente fácil detectar si algo podía romper otra parte del sistema.
 
-GitHub facilita bastante este proceso porque muestra las diferencias entre versiones del código, lo que ayuda a revisar modificaciones de forma más clara.
+No hicimos un proceso de revisión extremadamente formal, pero sí tratamos de no subir cambios muy grandes de golpe porque eso luego genera más conflictos.
 
-En general tratamos de mantener los Pull Requests relativamente pequeños para que la revisión sea más sencilla.
+## CI/CD
 
----
+El repositorio incluye un pipeline básico de CI/CD. No es algo demasiado complejo, pero sirve para verificar que el proyecto al menos pueda ejecutarse después de ciertos cambios.
 
-# CI/CD
+Cuando se hace push al repositorio o se abre un Pull Request se pueden ejecutar algunas verificaciones automáticas, por ejemplo instalación de dependencias o revisión básica del proyecto.
 
-El proyecto incluye un pipeline básico de **CI/CD (Continuous Integration / Continuous Deployment)** que permite automatizar algunas tareas cuando se realizan cambios en el repositorio.
+La idea es que si algo rompe la aplicación se detecte antes de que el cambio llegue a la rama principal.
 
-La idea principal es evitar integrar código que pueda romper el funcionamiento del sistema.
+## Deploy del sistema
 
-El pipeline se ejecuta automáticamente cuando se realiza un push o un Pull Request en el repositorio.
+El sistema está pensado para ejecutarse como una aplicación web tradicional.
 
-Entre las tareas que se pueden ejecutar dentro del pipeline se encuentran:
+El frontend está hecho en **React**, por lo que puede desplegarse como una aplicación web estática en algún servicio de hosting.
 
-- instalación de dependencias del proyecto
-- ejecución de pruebas básicas
-- verificación de compilación del proyecto
-- validación de estructura del código
+El backend está desarrollado con **Node.js y Express**, así que simplemente necesita un entorno donde se pueda ejecutar el servidor.
 
-Esto permite detectar errores antes de que los cambios se integren completamente en la rama principal.
+Para la base de datos usamos **Supabase**, que en realidad funciona sobre **PostgreSQL**. Esto facilitó bastante el proyecto porque no tuvimos que configurar manualmente servidores de base de datos ni infraestructura adicional.
 
----
+Una vez desplegados estos componentes el flujo es bastante directo: el frontend hace solicitudes al backend mediante la API y el backend se encarga de consultar o actualizar información en la base de datos.
 
-# Deploy del Sistema
+## Integraciones externas
 
-El sistema puede desplegarse utilizando una arquitectura web estándar.
+Además del sistema principal, el proyecto utiliza algunos servicios externos.
 
-El frontend desarrollado en **React** puede desplegarse como una aplicación web estática en un servicio de hosting o plataforma cloud.
+Uno de ellos es **Supabase**, que usamos como plataforma de base de datos en cloud. Nos permitió trabajar con PostgreSQL sin tener que administrar servidores propios.
 
-El backend desarrollado con **Node.js y Express** puede ejecutarse en un servidor que permita correr aplicaciones JavaScript.
+También existe una integración con un servicio de **inteligencia artificial en la nube**. Este servicio analiza algunos indicadores de los proyectos (avance, fechas, riesgos registrados) y devuelve una clasificación que ayuda a determinar el estado del proyecto dentro del dashboard.
 
-La base de datos se encuentra alojada en **Supabase**, que utiliza **PostgreSQL** como motor de base de datos y proporciona una infraestructura cloud administrada.
+## Problemas frecuentes
 
-Una vez desplegados estos componentes, el frontend se comunica con el backend mediante una API y el backend se conecta a la base de datos para gestionar la información de los proyectos.
+Durante el desarrollo nos encontramos con algunos problemas bastante comunes.
 
----
+Uno de los más frecuentes es que el proyecto no inicia porque faltan dependencias del frontend o del backend. En esos casos normalmente basta con volver a instalar las dependencias del proyecto.
 
-# Integraciones externas
+Otro problema típico aparece cuando el backend no logra conectarse correctamente con Supabase. Generalmente esto se debe a credenciales mal configuradas o variables de entorno incorrectas.
 
-El sistema también utiliza algunos servicios externos que forman parte de la arquitectura general del proyecto.
-
-Entre ellos se encuentra:
-
-**Supabase**
-Utilizado como plataforma de base de datos basada en PostgreSQL.
-
-**Servicio de Inteligencia Artificial en la nube**
-Utilizado para analizar indicadores de proyectos y ayudar a detectar posibles riesgos de forma temprana.
-
-Estos servicios permiten simplificar la infraestructura del sistema y concentrar el desarrollo principalmente en la lógica de la aplicación.
-
----
-
-# Problemas frecuentes
-
-Durante el desarrollo del proyecto algunos problemas comunes que pueden aparecer incluyen:
-
-**Dependencias no instaladas**
-
-Si el proyecto no inicia correctamente, normalmente es necesario verificar que las dependencias del frontend o backend estén instaladas.
-
-**Problemas de conexión con la base de datos**
-
-Si el backend no puede conectarse a Supabase, es necesario revisar las credenciales o las variables de entorno utilizadas para la conexión.
-
-**Errores de compilación en React**
-
-En algunos casos errores de sintaxis o dependencias faltantes pueden impedir que el frontend compile correctamente.
-
-Generalmente revisar los mensajes de error en la consola permite identificar el problema con relativa facilidad.
-
----
-
-Esta sección de la wiki busca documentar de forma general cómo se organiza el desarrollo del proyecto y cómo se integran los cambios dentro del repositorio.
+También pueden aparecer errores en React cuando alguna dependencia falta o existe un problema de sintaxis. En esos casos revisar la consola suele indicar bastante claro dónde está el error.
