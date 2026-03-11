@@ -71,7 +71,8 @@ Para entender mejor cómo se comunican los componentes del sistema, el siguiente
 
 El sistema sigue una estructura típica de aplicación web donde el usuario interactúa con el frontend, el frontend se comunica con el backend mediante una API y el backend gestiona la información almacenada en la base de datos.
 
-
+```mermaid
+flowchart LR
 
 User[Usuario]
 
