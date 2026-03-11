@@ -67,9 +67,9 @@ Este flujo permite que cada componente del sistema tenga una responsabilidad cla
 
 # Diagrama de Arquitectura
 
-Para entender mejor cómo se comunican los componentes del sistema, el siguiente diagrama muestra la arquitectura general de la aplicación.
+Para entender mejor cómo interactúan los componentes del sistema, el siguiente diagrama muestra la arquitectura general de la aplicación.
 
-El sistema sigue una estructura típica de aplicación web donde el usuario interactúa con el frontend, el frontend se comunica con el backend mediante una API y el backend gestiona la información almacenada en la base de datos.
+El sistema sigue una arquitectura web donde el usuario interactúa con el frontend, el frontend se comunica con el backend mediante una API y el backend gestiona la información almacenada en la base de datos. Además, se integra un servicio de inteligencia artificial en la nube que analiza los datos de los proyectos para detectar riesgos tempranos y determinar el estado del proyecto.
 
 ```mermaid
 flowchart LR
@@ -86,13 +86,20 @@ Projects[Gestión de Proyectos]
 
 Risk[Gestión de Riesgos]
 
+AI[AI Risk Analysis\nCloud Service]
+
 DB[(PostgreSQL Database)]
 
 User --> Frontend
-Frontend --> API
+Frontend -->|HTTPS / REST API| API
+
 API --> Auth
 API --> Projects
 API --> Risk
+
 Projects --> DB
 Risk --> DB
 Auth --> DB
+
+API --> AI
+AI -->|Clasificación de riesgo\nEstado del proyecto\nSemáforo| API
