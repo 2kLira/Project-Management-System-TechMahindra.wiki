@@ -145,4 +145,4 @@ Documento de Administración
 https://docs.google.com/document/d/1QnhQOD2MY3egkMplY7OGg5I2mqk3cotl_Y8lFvnvPAk/edit?usp=sharing  
 
 Documento SRS  
-https://docs.google.com/document/d/1q0suL3sIyVnFmyvDb8CXy2_ZpmI6thqmAuCOivzd8iQ/edit?usp=sharing  
+https://docs.google.com/document/d/1NKb4UaX6zvfqgr8z6-Nps2T4CJ6M0FI1wTgv0qJRc7E/edit?usp=sharing
