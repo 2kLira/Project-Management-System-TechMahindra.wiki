@@ -139,7 +139,7 @@ git clone https://github.com/2kLira/Project-Management-System-TechMahindra
 ## Plan de Proyecto y Documento de Requerimientos
 
 Plan de Pruebas  
-https://docs.google.com/document/d/1xS40M7Bbykmf3WY88Rx_C7ULIJbEWnXWg2FPkgzDUuA/edit?tab=t.0  
+https://docs.google.com/document/d/1ypge40mb-VJ3Zvml-XUgBIjfj71PdVHFtT7SJFEapK4/edit?usp=sharing
 
 Documento de Administración  
 https://docs.google.com/document/d/1QnhQOD2MY3egkMplY7OGg5I2mqk3cotl_Y8lFvnvPAk/edit?usp=sharing  
